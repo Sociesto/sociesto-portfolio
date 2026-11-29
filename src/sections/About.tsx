@@ -21,7 +21,7 @@ export function About() {
             </ClipReveal>
             <FadeUp delay={0.15}>
               <p className="text-base leading-relaxed mb-4" style={{ fontFamily: FB, color: `${DARK}60` }}>
-                Founded in 2016, SOCIESTO started as a two-person design studio and has grown into a 35-person creative agency working with brands across four continents.
+                Founded in 2022, SOCIESTO started as a two-person design studio and has grown into a 9-person creative agency working with brands across four continents.
               </p>
               <p className="text-base leading-relaxed mb-10" style={{ fontFamily: FB, color: `${DARK}60` }}>
                 We believe great design is invisible — you only notice the results. Our process is collaborative, iterative, and always rooted in strategy. We don&apos;t just make things look good — we make things <em>work</em>.
@@ -45,7 +45,7 @@ export function About() {
                   transition={{ type: "spring", stiffness: 260, damping: 26 }}
                   className="flex-1 rounded-2xl flex flex-col items-center justify-center p-4"
                   style={{ backgroundColor: O }}>
-                  <span className="text-4xl font-black leading-none" style={{ fontFamily: FD, color: LIGHT }}>98%</span>
+                  <span className="text-4xl font-black leading-none" style={{ fontFamily: FD, color: LIGHT }}>95%</span>
                   <span className="text-[10px] tracking-widest uppercase mt-1 text-center"
                     style={{ fontFamily: FB, color: `${LIGHT}70` }}>Client Satisfaction</span>
                 </motion.div>

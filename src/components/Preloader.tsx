@@ -58,7 +58,7 @@ export function Preloader({ onDone }: { onDone: () => void }) {
                 <span className="text-[10px] tracking-widest shrink-0" style={{ fontFamily: FB, color: `${LIGHT}35` }}>Loading</span>
               </motion.div>
               <div className="flex justify-between">
-                {["Digital Agency · Est. 2016", "120+ Projects"].map(t => (
+                {["Digital Agency · Est. 2022", "40+ Projects"].map(t => (
                   <motion.p key={t} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}
                     className="text-[10px] tracking-[0.4em] uppercase" style={{ fontFamily: FB, color: `${LIGHT}25` }}>{t}</motion.p>
                 ))}

@@ -39,7 +39,7 @@ export function Hero({ loaded }: { loaded: boolean }) {
         <motion.div {...reveal(0.55)}
           className="flex justify-between items-center px-8 lg:px-16 pt-24 pb-8 border-b"
           style={{ borderColor: `${LIGHT}08` }}>
-          {["Portfolio — 2024", "Est. 2016 · 35 People", "120+ Projects"].map((t, i) => (
+          {["Portfolio — 2024", "Est. 2022 · 9+ People", "40+ Projects"].map((t, i) => (
             <p key={i} className={`text-[10px] tracking-[0.5em] uppercase${i === 2 ? " hidden sm:block" : ""}`}
               style={{ fontFamily: FB, color: `${LIGHT}35` }}>{t}</p>
           ))}
@@ -113,7 +113,7 @@ export function Hero({ loaded }: { loaded: boolean }) {
 
       {/* ticker */}
       <div className="relative z-10 py-4 border-t overflow-hidden" style={{ borderColor: `${LIGHT}08`, color: `${LIGHT}40` }}>
-        <Marquee items={["SOCIESTO", "DIGITAL AGENCY", "EST. 2016", "120+ PROJECTS", "98% SATISFACTION"]}
+        <Marquee items={["SOCIESTO", "DIGITAL AGENCY", "EST. 2022", "40+ PROJECTS", "95% SATISFACTION"]}
           speed={32} color={`${LIGHT}40`} />
       </div>
     </section>

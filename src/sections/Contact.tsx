@@ -27,7 +27,7 @@ export function Contact() {
               </h2>
             </ClipReveal>
             <FadeUp delay={0.2} className="mt-10 flex flex-col gap-5">
-              {[["hello@sociesto.co", "Email"], ["+1 (415) 000-0000", "Phone"], ["San Francisco, CA", "Location"]].map(([v, l]) => (
+              {[["sociesto@gmail.com", "Email"], ["+91 92117 83146", "Phone"], ["SDA Market, Delhi", "Location"]].map(([v, l]) => (
                 <motion.div key={l} whileHover={{ x: 5 }} transition={{ type: "spring", stiffness: 300, damping: 28 }}
                   className="flex items-center gap-4 border-b pb-5" style={{ borderColor: `${LIGHT}20` }}>
                   <span className="text-[10px] tracking-widest uppercase w-20 shrink-0"

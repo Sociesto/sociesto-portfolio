@@ -27,12 +27,12 @@ export function Footer() {
               ))}
             </div>
             <div className="flex flex-col items-end gap-2">
-              <motion.a href="https://www.smarrtifai.com" whileHover={{ x: -3, opacity: 0.7 }}
+              <motion.a href="h" whileHover={{ x: -3, opacity: 0.7 }}
                 className="flex items-center gap-1.5 text-xs font-bold"
                 style={{ fontFamily: FB, color: `${LIGHT}40` }}>
                 <ArrowLeft size={11} /> Back to Home
               </motion.a>
-              <p className="text-xs" style={{ fontFamily: FB, color: `${LIGHT}20` }}>© 2024 SOCIESTO.</p>
+              <p className="text-xs" style={{ fontFamily: FB, color: `${LIGHT}20` }}>© 2026 SOCIESTO.</p>
             </div>
           </div>
         </div>

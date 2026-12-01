@@ -34,7 +34,7 @@ export function Nav({ loaded }: { loaded: boolean }) {
           <span style={{ color: scrolled ? DARK : LIGHT, transition: "color 300ms ease" }}>TO</span>
         </a>
         <motion.a
-          href="https://sociesto-pi.vercel.app"
+          href="https://www.sociesto.com"
           whileHover={{ x: -3 }}
           transition={{ type: "spring", stiffness: 300, damping: 28 }}
           className="flex items-center gap-1.5 text-xs font-bold px-4 py-2 rounded-full border transition-all duration-300"
